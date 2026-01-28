@@ -1,0 +1,355 @@
+ *{
+    margin: 0;
+    padding: 0;
+}
+
+ .marquee-container {
+    display: flex;
+    gap: 20px; /* space between marquees */
+    padding: 20px;
+  }
+
+  .marquee-container marquee {
+    width: 70%; /* half width for each marquee */
+    background-color: #444343;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 10px;
+    color: #4b05ee;
+  }
+
+ .login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f6f6f7;
+}
+
+.login {
+    border: 1px solid black;
+    margin: 10px;
+    background-color: rgb(245, 247, 248);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0);
+    width: 300px;
+}
+
+.login form h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.login form input {
+    padding: 10px;
+    margin-top: 15px;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.login form button {
+ 
+  width: 100%;
+  padding: 10px;
+  margin-top: 20px;
+  background-color: #4CAF50;
+  color: white;
+  border-radius: 2px;
+  cursor: pointer;
+
+}
+.login form button a{
+  text-decoration: none;
+  color: white;
+
+}
+
+
+
+.login form button:hover {
+    background-color: #f8f403;
+}
+
+ .register{
+    margin: 10px;
+    border: 2px solid black;
+    width: 300px;
+    padding: 30px; 
+ }
+ .register-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f2f2f2;
+}
+
+.register {
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+}
+
+.register form h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.register form input {
+    padding: 10px;
+    margin-top: 15px;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.register form button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.register form button:hover {
+    background-color: #2c2c2c;
+}
+
+    
+   .header h1{
+       color: blue;
+       text-align: center;
+       font-size: 2em;
+       
+       background-color: rgb(81, 81, 81);
+       padding: 20px; 
+ 
+
+  } 
+   .r{
+    color: blue;
+
+   }
+   .d{
+    background-color: #88857d;
+   }
+  .header .nav {
+       padding: 30px;
+       background-color: gray;
+ 
+  }
+  .header .nav ul {
+       list-style: none;
+       float: right;
+       margin-right: 30px;
+       display:flex;
+  }
+  .header .nav ul li {
+    margin-right: 50px;
+    font-size: 20px;
+       
+  }
+  .header .nav ul li a {
+       text-decoration: none;
+       color: white;
+  }
+  .home h1{
+       text-align: center;
+       color: red;
+       font-size: 2em;
+       margin-top: 20px;
+       margin-bottom: 20px;
+  }
+  .photo-row {
+    display: flex;
+    justify-content: space-around; /* center the images horizontally */
+    gap: 10px; /* spacing between photos */
+    padding: 20px;
+    background-color: #f9f9f9;
+  }
+
+  .photo-row img {
+    width: 150px; /* fixed width for each image */
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    object-fit: cover;
+  }
+   .photo-r { 
+    display: flex;
+    justify-content: space-around;
+     gap: 10px; 
+    padding: 20px;
+    background-color: #f9f9f9;
+  } 
+
+   .photo-r img {
+    width: 150px; 
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    object-fit: cover;
+  }  
+  .photo-row .cadu{
+    width:10%;
+    
+  }
+  .photo-r .c{
+    width: 10%;
+    
+    
+  }
+  .photo-r .m{
+    text-decoration: none;
+    border: 1px solid #444343;
+    padding: 5px 10px;
+    background-color: lime;
+    color:#f8f403;
+    font-family:sans-serif ;
+    border-radius:5px ;
+
+
+
+  }.photo-row .m{
+    
+    text-decoration: none;
+    border: 1px solid #444343;
+    padding:5px 10px;
+    background-color: lime;
+    color:#f8f403;
+    font-family:sans-serif ;
+    border-radius:5px ;
+    
+
+    
+  }
+  .photo-row .n{
+    margin-bottom: 10px;
+    width: 100%;
+    height: 20%;
+    overflow: hidden;
+  }
+  .photo-r .n{
+    margin-bottom: 10px;
+    width: 100%;
+    height: 30%;
+    overflow: hidden;
+  }
+  
+  /* .button{
+    
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #007BFF; 
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-family: sans-serif;
+} */
+  .g{
+    background-color: #444343;
+    color: #4b05ee;
+    text-align: center;
+    
+  }
+
+  .z{
+    display: inline-block;
+    padding: 5px ;
+    background-color: #007BFF; 
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: sans-serif;
+  }
+  .q{
+    
+    display: inline-block;
+    padding: 5px;
+    background-color: #007BFF; 
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 10px;
+    font-family: sans-serif;
+  }
+  .w{
+    display: inline-block;
+    padding: 5px;
+    background-color: #007BFF; 
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 10px;
+    font-family: sans-serif;
+  }
+  .t{
+    display: inline-block;
+    padding: 5px ;
+    background-color: #007BFF; 
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 10px;
+    font-family: sans-serif;
+  }
+  .y{
+    display: inline-block;
+    padding: 5px ;
+    background-color: #007BFF; 
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 10px;
+    font-family: sans-serif;
+  }
+  .u{
+    display: inline-block;
+    padding: 5px;
+    background-color: #007BFF; 
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 10px;
+    font-family: sans-serif;
+  }
+  .o{
+    display: inline-block;
+    padding: 5px;
+    background-color: #007BFF; 
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 10px;
+    font-family: sans-serif;
+  }
+  .k{
+    display: inline-block;
+    padding: 5px ;
+    background-color: #007BFF; 
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 10px;
+    font-family: sans-serif;
+  }
+  .RD{
+    display: inline-block;
+  padding: 5px;
+  background-color: #fc1403; 
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 10px;
+  font-family: sans-serif;
+  }
+  
